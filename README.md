@@ -1,16 +1,21 @@
-## Hi there 👋
+# Good evening, I'm SolarCanyon14 📚
 
-<!--
-**SolarCanyon14/SolarCanyon14** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Open-source maintainer · learning Swedish
 
-Here are some ideas to get you started:
+> One more refactor. 🧪
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- 🎯 Interested in developer tooling and clean code
+- 🌱 Learning Malay and Bulgarian
+- developer tooling
+- clean code
+- Zig
+- Swift & iOS
+- Scala
+- Bash
+- Python
+- Ruby
+- Go
+- ⚡ My side projects have side projects.
+- Learning French
+
+_Cheers!_
